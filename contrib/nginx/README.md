@@ -9,7 +9,7 @@ Host-level nginx files for `open.africa` (dokku app `ckan`). The folder names sh
 
 ## Global page-request cap
 
-- Limits page requests from **all clients combined** to 300 per minute (5/s), with a burst of 50.
+- Limits page requests from **all clients combined** to 600 per minute (10/s), with a burst of 100.
 - Exempt: `/api/`, `/webassets/`, `/base/`, `/favicon.ico` and `/robots.txt`.
 - Rejected requests get a 429. The status comes from `limit_req_status 429` in the existing `cfa-bot-limiter.conf` on the host, which is not in this repo yet.
 
